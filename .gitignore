@@ -1,0 +1,36 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+style_backup.css
+
+# Temporary files
+*.tmp
+*.temp

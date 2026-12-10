@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Terminal | Neeraj J.</title>
+    
+    <meta name="description"
+      content="Explore Neeraj J's professional portfolio through an interactive command-line terminal featuring skills, projects, education, resumes and career information.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio-assistant.css">
+    <script src="terminal.js" defer></script>
+
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assests/favicon.svg">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+</head>
+
+<body class="subpage-body">
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo"><span>Neeraj J</span></a>
+
+            <button class="menu-button" type="button"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            
+<!-- ===== PROFESSIONAL NAVIGATION ===== -->
+
+
+<ul class="nav-links">
+
+    <li><a href="index.html#home">Home</a></li>
+
+    <li><a href="index.html#about">About</a></li>
+
+    <li><a href="index.html#skills">Skills</a></li>
+
+    <li><a href="index.html#projects">Projects</a></li>
+
+    <li class="nav-dropdown">
+
+        <button class="dropdown-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="more-menu">
+
+            More <span class="dropdown-arrow">⌄</span>
+
+        </button>
+
+        <ul class="dropdown-menu" id="more-menu">
+
+            <li>
+                <a href="education.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🎓 Education
+                </a>
+            </li>
+
+            <li>
+                <a href="tools.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🛠️ Tools & Technologies
+                </a>
+            </li>
+
+            <li>
+                <a href="strengths.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    💡 Professional Strengths
+                </a>
+            </li>
+
+            <li>
+                <a href="playground.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    💻 Coding Playground
+                </a>
+            </li>
+
+            <li>
+                <a href="terminal.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ⌨️ Portfolio Terminal
+                </a>
+            </li>
+
+            <li>
+                <a href="certifications.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🏅 Certificates
+                </a>
+            </li>
+
+            <li>
+                <a href="workshops.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    📅 Workshops & Events
+                </a>
+            </li>
+
+            <li>
+                <a href="highlights.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ⭐ Highlights
+                </a>
+            </li>
+
+            <li>
+                <a href="faq.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ❔ FAQ
+                </a>
+            </li>
+
+        </ul>
+
+    </li>
+
+    <li><a href="index.html#resume">Resume</a></li>
+
+    <li><a href="index.html#contact">Contact</a></li>
+
+</ul>
+     
+
+        </nav>
+    </header>
+
+
+   
+
+   
+
+  <!-- =====================================
+     INTERACTIVE PORTFOLIO TERMINAL
+====================================== -->
+
+<main class="subpage-main">
+
+<section id="terminal" class="section terminal-section">
+
+    <div class="section-heading">
+
+        <span class="section-eyebrow">
+            EXPLORE MY DIGITAL WORKSPACE
+        </span>
+
+        <h2>
+            Interactive <span>Portfolio Terminal</span>
+        </h2>
+
+        <p>
+            Explore my skills, projects, education and
+            professional journey through an interactive
+            command-line experience.
+        </p>
+
+    </div>
+
+
+    <div class="terminal-container">
+
+
+        <!-- ===== Terminal Header ===== -->
+
+        <div class="terminal-header">
+
+            <div class="terminal-window-dots">
+
+                <span class="terminal-dot red"></span>
+
+                <span class="terminal-dot yellow"></span>
+
+                <span class="terminal-dot green"></span>
+
+            </div>
+
+            <span class="terminal-window-title">
+                neeraj@portfolio: ~
+            </span>
+
+            <span class="terminal-version">
+                v1.0
+            </span>
+
+        </div>
+
+
+        <!-- ===== Terminal Information ===== -->
+
+        <div class="terminal-toolbar">
+
+            <div class="terminal-connection">
+
+                <span class="terminal-online-dot"></span>
+
+                <span>System Online</span>
+
+            </div>
+
+            <button
+                type="button"
+                id="terminalClear"
+                class="terminal-clear-btn">
+
+                Clear Terminal
+
+            </button>
+
+        </div>
+
+
+        <!-- ===== Terminal Screen ===== -->
+
+        <div class="terminal-screen"
+             id="terminalScreen">
+
+
+            <!-- ===== Welcome Message ===== -->
+
+            <div class="terminal-welcome">
+
+                <div class="terminal-brand">
+                    NEERAJ J. — PORTFOLIO TERMINAL
+                </div>
+
+                <div class="terminal-system-message">
+                    [OK] System initialized successfully.
+                </div>
+
+                <div class="terminal-system-message">
+                    [OK] Portfolio environment loaded.
+                </div>
+
+                <p>
+                    Welcome to my interactive portfolio!
+                </p>
+
+                <p>
+                    Type <span class="terminal-highlight">
+                        help
+                    </span> to view available commands.
+                </p>
+
+            </div>
+
+
+            <!-- ===== Command Output ===== -->
+
+            <div id="terminalOutput"
+                 class="terminal-output"
+                 role="log"
+                 aria-live="polite">
+
+            </div>
+
+
+            <!-- ===== Command Input ===== -->
+
+            <form id="terminalForm"
+                  class="terminal-input-row">
+
+                <span class="terminal-prompt">
+
+                    <span class="terminal-user">
+                        visitor@portfolio
+                    </span>
+
+                    <span class="terminal-path">
+                        :~
+                    </span>
+
+                    <span class="terminal-symbol">
+                        $
+                    </span>
+
+                </span>
+
+                <input
+                    type="text"
+                    id="terminalInput"
+                    placeholder="Enter command..."
+                    aria-label="Terminal command"
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false">
+
+                <button
+                    type="submit"
+                    class="terminal-enter-btn"
+                    aria-label="Execute command">
+
+                    ↵
+
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- ===== Quick Commands ===== -->
+
+        <div class="terminal-quick-commands">
+
+            <span class="terminal-quick-label">
+                QUICK COMMANDS
+            </span>
+
+            <div class="terminal-command-buttons">
+
+                <button type="button"
+                        data-command="help">
+                    help
+                </button>
+
+                <button type="button"
+                        data-command="about">
+                    about
+                </button>
+
+                <button type="button"
+                        data-command="skills">
+                    skills
+                </button>
+
+                <button type="button"
+                        data-command="projects">
+                    projects
+                </button>
+
+                <button type="button"
+                        data-command="education">
+                    education
+                </button>
+
+                <button type="button"
+                        data-command="resume">
+                    resume
+                </button>
+
+                <button type="button"
+                        data-command="contact">
+                    contact
+                </button>
+
+                <button type="button"
+                        data-command="clear">
+                    clear
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ===== Terminal Footer ===== -->
+
+        <div class="terminal-footer">
+
+            <span>
+                ● Interactive CLI Environment
+            </span>
+
+            <span>
+                ↑ ↓ Command History
+            </span>
+
+            <span>
+                UTF-8
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</main>
+
+     <!-- Creative Portfolio Footer -->
+<footer class="creative-footer">
+    <div class="footer-content">
+        <div class="footer-logo">NJ</div>
+
+        <div class="footer-message">
+            <h3>Thanks for visiting!</h3>
+            <p>Explore my work and projects.</p>
+        </div>
+
+        <a href="terminal.html" class="footer-arrow" aria-label="Back to top">
+            ↗
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>PORTFOLIO</span>
+        <span>© 2026 Neeraj J.All rights reserved.</span>
+    </div>
+</footer>
+
+    <!-- ===== Separate Page JavaScript ===== -->
+
+    <script src="subpage.js" defer></script>
+    <script src="portfolio-assistant.js" defer></script>
+    <script src="portfolio-recruiter.js" defer></script>
+    <script src="portfolio-chat-storage.js" defer></script>
+    <script src="portfolio-chat-loader.js" defer></script>
+
+
+</body>
+
+</html>

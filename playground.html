@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coding Playground | Neeraj J.</title>
+    <meta name="description"
+      content="Experiment with Python, JavaScript and SQLite in Neeraj J's interactive coding playground featuring a browser-based code editor and execution environment.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio-assistant.css">
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assests/favicon.svg">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    
+<!-- ===== CodeMirror Stylesheets ===== -->
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css">
+
+
+<!-- ===== CodeMirror Core ===== -->
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js">
+</script>
+
+
+<!-- ===== Programming Language Modes ===== -->
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js">
+</script>
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js">
+</script>
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/sql/sql.min.js">
+</script>
+
+
+<!-- ===== CodeMirror Extensions ===== -->
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js">
+</script>
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js">
+</script>
+
+<script defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/selection/active-line.min.js">
+</script>
+
+
+<!-- ===== Coding Playground Controller ===== -->
+
+<script src="playground.js" defer></script>
+
+
+</head>
+
+<body class="subpage-body">
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo"><span>Neeraj J</span></a>
+
+            <button class="menu-button" type="button"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            
+<!-- ===== PROFESSIONAL NAVIGATION ===== -->
+
+
+<ul class="nav-links">
+
+    <li><a href="index.html#home">Home</a></li>
+
+    <li><a href="index.html#about">About</a></li>
+
+    <li><a href="index.html#skills">Skills</a></li>
+
+    <li><a href="index.html#projects">Projects</a></li>
+
+    <li class="nav-dropdown">
+
+        <button class="dropdown-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="more-menu">
+
+            More <span class="dropdown-arrow">⌄</span>
+
+        </button>
+
+        <ul class="dropdown-menu" id="more-menu">
+
+            <li>
+                <a href="education.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🎓 Education
+                </a>
+            </li>
+
+            <li>
+                <a href="tools.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🛠️ Tools & Technologies
+                </a>
+            </li>
+
+            <li>
+                <a href="strengths.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    💡 Professional Strengths
+                </a>
+            </li>
+
+            <li>
+                <a href="playground.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    💻 Coding Playground
+                </a>
+            </li>
+
+            <li>
+                <a href="terminal.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ⌨️ Portfolio Terminal
+                </a>
+            </li>
+
+            <li>
+                <a href="certifications.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    🏅 Certificates
+                </a>
+            </li>
+
+            <li>
+                <a href="workshops.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    📅 Workshops & Events
+                </a>
+            </li>
+
+            <li>
+                <a href="highlights.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ⭐ Highlights
+                </a>
+            </li>
+
+            <li>
+                <a href="faq.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ❔ FAQ
+                </a>
+            </li>
+
+        </ul>
+
+    </li>
+
+    <li><a href="index.html#resume">Resume</a></li>
+
+    <li><a href="index.html#contact">Contact</a></li>
+
+</ul>
+     
+
+        </nav>
+    </header>
+
+
+   
+
+   
+
+   <!-- ===== PROFESSIONAL STRENGTHS SECTION ===== -->
+
+<main class="subpage-main">
+
+
+<!-- ===== INTERACTIVE CODING PLAYGROUND ===== -->
+
+<section id="playground" class="section playground-section">
+
+    <div class="section-heading">
+
+        <span class="section-eyebrow">
+            EXPERIMENT WITH CODE
+        </span>
+
+        <h2>Interactive <span>Coding Playground</span></h2>
+
+        <p>
+            Explore programming concepts through hands-on
+            coding and real-time execution.
+        </p>
+
+    </div>
+
+    <div class="playground-container">
+
+        <!-- Window Header -->
+
+        <div class="playground-header">
+
+            <div class="playground-window-dots">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
+            </div>
+
+            <span class="playground-window-title">
+                Code Playground
+            </span>
+
+            <span class="playground-version">v1.0</span>
+
+        </div>
+
+        <!-- Programming Languages -->
+
+        <div class="playground-toolbar">
+
+            <div class="language-tabs">
+
+                <button type="button"
+                        class="language-tab active"
+                        data-language="python">
+                    <i class="devicon-python-plain"></i>
+                    Python
+                </button>
+
+                <button type="button"
+                        class="language-tab"
+                        data-language="javascript">
+                    <i class="devicon-javascript-plain"></i>
+                    JavaScript
+                </button>
+
+                <button type="button"
+                        class="language-tab"
+                        data-language="sql">
+                    <i class="devicon-mysql-original"></i>
+                    SQL
+                </button>
+
+            </div>
+
+            <select id="playgroundExample"
+                    aria-label="Select coding example">
+
+                <option value="hello">Hello World</option>
+                <option value="variables">Variables</option>
+                <option value="loops">Loops</option>
+                <option value="functions">Functions</option>
+                <option value="calculator">Calculator</option>
+
+            </select>
+
+        </div>
+
+        <!-- Code Editor -->
+
+        <div class="playground-editor">
+
+            <div class="editor-header">
+
+                <span id="playgroundFileName">
+                    main.py
+                </span>
+
+                <span>Editable Code</span>
+
+            </div>
+
+            <textarea
+                id="playgroundCode"
+                aria-label="Code editor"
+                spellcheck="false"
+                autocomplete="off"
+                autocapitalize="off"
+            ># Welcome to my coding playground
+
+name = "Developer"
+
+print(f"Hello, {name}!")
+
+for i in range(1, 6):
+    print(i)</textarea>
+
+        </div>
+
+        <!-- Action Buttons -->
+
+        <div class="playground-actions">
+
+            <button type="button"
+                    id="runPlaygroundCode"
+                    class="playground-run-btn">
+                ▶ Run Code
+            </button>
+
+            <button type="button"
+                    id="resetPlaygroundCode"
+                    class="playground-action-btn">
+                ↻ Reset
+            </button>
+
+            <button type="button"
+                    id="copyPlaygroundCode"
+                    class="playground-action-btn">
+                📋 Copy Code
+            </button>
+
+            <button type="button"
+                    id="clearPlaygroundOutput"
+                    class="playground-action-btn">
+                Clear Output
+            </button>
+
+        </div>
+
+        <!-- Output Console -->
+
+        <div class="playground-console">
+
+            <div class="console-header">
+
+                <span>OUTPUT CONSOLE</span>
+
+                <span id="playgroundStatus"
+                      role="status">
+                    Ready
+                </span>
+
+            </div>
+
+            <pre id="playgroundOutput"
+                 aria-live="polite">Click Run Code to execute your program.</pre>
+
+        </div>
+
+        <!-- Footer Information -->
+
+        <div class="playground-footer">
+
+            <span>● Browser-Based Execution</span>
+
+            <span id="playgroundLanguage">
+                Language: Python
+            </span>
+
+            <span id="playgroundExecutionTime">
+                Execution Time: --
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</main>
+
+     <!-- Creative Portfolio Footer -->
+<footer class="creative-footer">
+    <div class="footer-content">
+        <div class="footer-logo">NJ</div>
+
+        <div class="footer-message">
+            <h3>Thanks for visiting!</h3>
+            <p>Explore my work and projects.</p>
+        </div>
+
+        <a href="playground.html" class="footer-arrow" aria-label="Back to top">
+            ↗
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>PORTFOLIO</span>
+        <span>© 2026 Neeraj J.All rights reserved.</span>
+    </div>
+</footer>
+
+    <!-- ===== Separate Page JavaScript ===== -->
+
+    <script src="subpage.js" defer></script>
+    <script src="portfolio-assistant.js" defer></script>
+    <script src="portfolio-recruiter.js" defer></script>
+    <script src="portfolio-chat-storage.js" defer></script>
+    <script src="portfolio-chat-loader.js" defer></script>
+
+
+</body>
+
+</html>

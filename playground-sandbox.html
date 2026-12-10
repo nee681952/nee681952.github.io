@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="Content-Security-Policy"
+          content="
+            default-src 'none';
+            script-src 'unsafe-inline' 'unsafe-eval'
+                blob:
+                https://cdn.jsdelivr.net
+                https://cdnjs.cloudflare.com;
+            worker-src blob:;
+            connect-src
+                https://cdn.jsdelivr.net
+                https://cdnjs.cloudflare.com;
+            object-src 'none';
+            base-uri 'none';
+            form-action 'none';
+          ">
+
+    <title>Playground Execution Sandbox</title>
+
+</head>
+
+<body>
+
+<script>
+
+"use strict";
+
+let worker = null;
+
+function stopWorker() {
+
+    if (worker) {
+
+        worker.terminate();
+
+        worker = null;
+
+    }
+
+}
+
+window.addEventListener("message", event => {
+
+    if (event.source !== window.parent) return;
+
+    const data = event.data;
+
+    if (!data || typeof data !== "object") return;
+
+    if (data.type === "stop") {
+
+        stopWorker();
+
+        return;
+
+    }
+
+    if (data.type !== "execute") return;
+
+    if (typeof data.workerSource !== "string") return;
+
+    stopWorker();
+
+    let workerURL;
+
+    try {
+
+        const blob = new Blob(
+            [data.workerSource],
+            { type: "application/javascript" }
+        );
+
+        workerURL = URL.createObjectURL(blob);
+
+        worker = new Worker(workerURL);
+
+        worker.onmessage = message => {
+
+            window.parent.postMessage({
+
+                type: "playground-result",
+
+                result: message.data
+
+            }, "*");
+
+        };
+
+        worker.onerror = error => {
+
+            window.parent.postMessage({
+
+                type: "playground-result",
+
+                result: {
+
+                    type: "error",
+
+                    output: error.message ||
+                        "Sandbox execution failed."
+
+                }
+
+            }, "*");
+
+        };
+
+        worker.postMessage(data.payload);
+
+    } catch (error) {
+
+        window.parent.postMessage({
+
+            type: "playground-result",
+
+            result: {
+
+                type: "error",
+
+                output: error.message
+
+            }
+
+        }, "*");
+
+    } finally {
+
+        if (workerURL) {
+
+            URL.revokeObjectURL(workerURL);
+
+        }
+
+    }
+
+});
+
+window.addEventListener("pagehide", stopWorker);
+
+</script>
+
+</body>
+
+</html>

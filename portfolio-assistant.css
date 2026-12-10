@@ -1,0 +1,1230 @@
+
+/* ==========================================
+   INTELLIGENT PORTFOLIO ASSISTANT
+   Premium Dark Purple Interface
+========================================== */
+
+#portfolio-chat-panel,
+#portfolio-chat-panel * {
+    box-sizing: border-box;
+}
+
+#portfolio-chat-panel {
+
+    width: 390px;
+    max-width: calc(100vw - 32px);
+
+    background: #12162b;
+    color: #f5f3ff;
+
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.45),
+        0 0 25px rgba(139, 92, 246, 0.08);
+
+    overflow: hidden;
+
+    font-family: inherit;
+    text-align: left;
+
+}
+
+#portfolio-chat-panel[hidden] {
+    display: none !important;
+}
+
+/* ===== Header ===== */
+
+.pa-header {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 18px;
+
+    background: linear-gradient(
+        135deg,
+        #251b40,
+        #171a32
+    );
+
+    border-bottom: 1px solid #30284a;
+
+}
+
+.pa-avatar {
+
+    width: 44px;
+    height: 44px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        135deg,
+        #a78bfa,
+        #7c3aed
+    );
+
+    border-radius: 13px;
+
+    font-size: 23px;
+
+}
+
+.pa-header-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.pa-header-info h3 {
+
+    margin: 0 0 5px;
+
+    color: #f5f3ff;
+    font-size: 16px;
+    font-weight: 700;
+
+}
+
+.pa-status {
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 11px;
+    color: #80e8ba;
+
+}
+
+.pa-status-dot {
+
+    width: 7px;
+    height: 7px;
+
+    background: #80e8ba;
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px #80e8ba;
+
+    animation: paPulse 2s infinite;
+
+}
+
+@keyframes paPulse {
+
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+}
+
+.pa-icon-button {
+
+    width: 32px;
+    height: 32px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    color: #b0b3ca;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.2s ease;
+
+}
+
+.pa-icon-button:hover {
+
+    color: #ffffff;
+
+    background: rgba(139, 92, 246, 0.18);
+
+    border-color: rgba(167, 139, 250, 0.3);
+
+}
+
+/* ===== Conversation Area ===== */
+
+.pa-messages {
+
+    height: 280px;
+
+    padding: 16px;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    background: #101326;
+
+    scrollbar-width: thin;
+    scrollbar-color: #51436d transparent;
+
+}
+
+.pa-message {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+
+    max-width: 95%;
+
+}
+
+.pa-message-avatar {
+
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    background: #292044;
+    border-radius: 8px;
+
+    font-size: 15px;
+
+}
+
+.pa-bubble {
+
+    min-width: 0;
+
+    padding: 12px 14px;
+
+    background: #20243b;
+
+    border: 1px solid rgba(167, 139, 250, 0.09);
+    border-radius: 4px 14px 14px 14px;
+
+    color: #e5e2f3;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+
+}
+
+.pa-message.user {
+
+    align-self: flex-end;
+    justify-content: flex-end;
+
+}
+
+.pa-message.user .pa-bubble {
+
+    background: linear-gradient(
+        135deg,
+        #7c3aed,
+        #6338b5
+    );
+
+    border: none;
+    border-radius: 14px 4px 14px 14px;
+
+    color: #ffffff;
+
+}
+
+.pa-message.user .pa-message-avatar {
+    display: none;
+}
+
+.pa-timestamp {
+
+    display: block;
+
+    margin-top: 7px;
+
+    color: #b0b3ca;
+    font-size: 10px;
+
+}
+
+.pa-message.user .pa-timestamp {
+    color: #ddd6fe;
+}
+
+/* ===== Response Links ===== */
+
+.pa-response-links {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+
+    margin-top: 12px;
+
+}
+
+.pa-response-links a {
+
+    display: inline-flex;
+    align-items: center;
+
+    padding: 7px 10px;
+
+    background: rgba(139, 92, 246, 0.12);
+
+    color: #c4b5fd;
+
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 8px;
+
+    font-size: 11px;
+    text-decoration: none;
+
+    transition: 0.2s ease;
+
+}
+
+.pa-response-links a:hover {
+
+    background: #7c3aed;
+    color: #ffffff;
+
+}
+
+/* ===== Quick Questions ===== */
+
+.pa-quick-area {
+
+    padding: 14px 16px;
+
+    border-top: 1px solid #292844;
+
+}
+
+.pa-quick-title {
+
+    margin: 0 0 10px;
+
+    color: #a78bfa;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+
+}
+
+.pa-quick-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+
+}
+
+.pa-quick-button {
+
+    padding: 7px 11px;
+
+    background: rgba(139, 92, 246, 0.07);
+
+    color: #c4b5fd;
+
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 20px;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+.pa-quick-button:hover {
+
+    background: rgba(139, 92, 246, 0.2);
+
+    border-color: #a78bfa;
+
+    transform: translateY(-2px);
+
+}
+
+/* ===== Message Input ===== */
+
+.pa-input-area {
+
+    padding: 14px 16px;
+
+    border-top: 1px solid #292844;
+
+}
+
+.pa-form {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 0;
+
+}
+
+.pa-input {
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 12px;
+
+    background: #0d1020;
+    color: #f5f3ff;
+
+    border: 1px solid #393550;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+
+}
+
+.pa-input::placeholder {
+    color: #898ba5;
+}
+
+.pa-input:focus {
+
+    border-color: #a78bfa;
+
+    box-shadow:
+        0 0 0 3px rgba(139, 92, 246, 0.1);
+
+}
+
+.pa-send {
+
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #a78bfa,
+        #7c3aed
+    );
+
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+.pa-send:hover {
+    filter: brightness(1.15);
+}
+
+.pa-send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ===== WhatsApp Button ===== */
+
+.pa-whatsapp {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 12px;
+    padding: 11px;
+
+    background: rgba(37, 211, 102, 0.1);
+
+    color: #80e8ba;
+
+    border: 1px solid rgba(37, 211, 102, 0.25);
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+
+}
+
+.pa-whatsapp:hover {
+
+    background: rgba(37, 211, 102, 0.2);
+    color: #a7f3d0;
+
+}
+
+/* ===== Footer ===== */
+
+.pa-footer {
+
+    padding: 0 12px 12px;
+
+    text-align: center;
+
+    color: #898ba5;
+
+    font-size: 10px;
+
+}
+
+/* ===== Typing Animation ===== */
+
+.pa-typing {
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 10px 14px;
+
+}
+
+.pa-typing span {
+
+    width: 6px;
+    height: 6px;
+
+    background: #a78bfa;
+    border-radius: 50%;
+
+    animation: paTyping 1.2s infinite;
+
+}
+
+.pa-typing span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.pa-typing span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes paTyping {
+
+    0%, 60%, 100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+
+    30% {
+        transform: translateY(-4px);
+        opacity: 1;
+    }
+
+}
+
+/* ===== Keyboard Accessibility ===== */
+
+#portfolio-chat-panel button:focus-visible,
+#portfolio-chat-panel a:focus-visible {
+
+    outline: 2px solid #c4b5fd;
+    outline-offset: 3px;
+
+}
+
+/* ===== Mobile Responsive ===== */
+
+@media (max-width: 480px) {
+
+    #portfolio-chat-panel {
+
+        width: calc(100vw - 28px);
+        max-width: calc(100vw - 28px);
+
+        border-radius: 16px;
+
+    }
+
+    .pa-header {
+        padding: 13px;
+    }
+
+    .pa-messages {
+
+        height: 240px;
+        max-height: 38dvh;
+
+        padding: 12px;
+
+    }
+
+    .pa-quick-area,
+    .pa-input-area {
+        padding: 12px;
+    }
+
+    .pa-input {
+        font-size: 16px;
+    }
+
+    .pa-quick-button {
+        font-size: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #portfolio-chat-panel *,
+    #portfolio-chat-panel *::before,
+    #portfolio-chat-panel *::after {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+}
+
+/* ===== Assistant Widget Positioning ===== */
+
+#portfolioChatWidget {
+
+    position: fixed !important;
+
+    right: 20px !important;
+    bottom: 20px !important;
+    left: auto !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    gap: 12px;
+
+    transform: none !important;
+
+    z-index: 99999 !important;
+
+}
+
+#portfolio-chat-panel {
+
+    position: relative;
+
+    max-height: calc(100dvh - 100px);
+
+    overflow-y: auto;
+
+}
+
+#portfolioChatWidget .chat-toggle {
+
+    position: static !important;
+
+    margin: 0 !important;
+
+}
+
+#portfolioChatWidget button:disabled {
+
+    opacity: 0.5;
+    cursor: not-allowed;
+
+}
+
+@media (max-width: 480px) {
+
+    #portfolioChatWidget {
+
+        right: 14px !important;
+        bottom: 14px !important;
+
+    }
+
+}
+
+/* ===== Chat History Privacy Notice ===== */
+
+.pa-privacy-note {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: #898ba5;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ==========================================
+   PORTFOLIO ASSISTANT RESPONSIVE DESIGN
+========================================== */
+
+/* ===== Global Responsive Layout ===== */
+
+#portfolioChatWidget {
+
+    position: fixed !important;
+
+    right: 24px !important;
+    bottom: 24px !important;
+    left: auto !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    gap: 12px;
+
+    max-width: calc(100vw - 48px);
+
+    z-index: 99999;
+
+}
+
+#portfolio-chat-panel {
+
+    width: 410px;
+
+    max-width: 100%;
+
+    max-height: calc(100vh - 110px);
+    max-height: calc(100dvh - 110px);
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+}
+
+#portfolio-chat-panel[hidden] {
+
+    display: none !important;
+
+}
+
+/* ===== Flexible Chat Components ===== */
+
+#portfolio-chat-panel .pa-header,
+#portfolio-chat-panel .pa-quick-area,
+#portfolio-chat-panel .pa-input-area,
+#portfolio-chat-panel .pa-footer {
+
+    flex-shrink: 0;
+
+}
+
+#portfolio-chat-panel .pa-header-info {
+
+    flex: 1;
+    min-width: 0;
+
+}
+
+#portfolio-chat-panel .pa-messages {
+
+    flex: 1 1 auto;
+
+    height: 300px;
+    min-height: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    overscroll-behavior: contain;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #514174 transparent;
+
+}
+
+#portfolio-chat-panel .pa-message {
+
+    min-width: 0;
+
+}
+
+#portfolio-chat-panel .pa-bubble {
+
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+
+    word-break: break-word;
+
+}
+
+#portfolio-chat-panel .pa-response-links {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+}
+
+#portfolio-chat-panel .pa-response-links a {
+
+    max-width: 100%;
+
+    overflow-wrap: anywhere;
+
+}
+
+#portfolio-chat-panel .pa-quick-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    max-height: 100px;
+
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+
+}
+
+#portfolio-chat-panel .pa-form {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+#portfolio-chat-panel .pa-input {
+
+    flex: 1;
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+#portfolio-chat-panel .pa-send {
+
+    flex-shrink: 0;
+
+}
+
+/* ===== Large Desktop ===== */
+
+@media (min-width: 1440px) {
+
+    #portfolio-chat-panel {
+
+        width: 430px;
+
+    }
+
+    #portfolio-chat-panel .pa-messages {
+
+        height: 340px;
+
+    }
+
+}
+
+/* ===== Laptop ===== */
+
+@media (min-width: 769px) and (max-width: 1200px) {
+
+    #portfolioChatWidget {
+
+        right: 20px !important;
+        bottom: 20px !important;
+
+    }
+
+    #portfolio-chat-panel {
+
+        width: 380px;
+
+    }
+
+    #portfolio-chat-panel .pa-messages {
+
+        height: 270px;
+
+    }
+
+}
+
+/* ===== Tablet ===== */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    #portfolioChatWidget {
+
+        right: 16px !important;
+        bottom: 16px !important;
+
+        max-width: calc(100vw - 32px);
+
+    }
+
+    #portfolio-chat-panel {
+
+        width: 390px;
+
+    }
+
+    #portfolio-chat-panel .pa-messages {
+
+        height: 280px;
+
+    }
+
+    #portfolio-chat-panel .pa-icon-button {
+
+        min-width: 40px;
+        min-height: 40px;
+
+    }
+
+}
+
+/* ===== Mobile Devices ===== */
+
+@media (max-width: 480px) {
+
+    #portfolioChatWidget {
+
+        right: 12px !important;
+        bottom: max(12px, env(safe-area-inset-bottom)) !important;
+
+        max-width: calc(100vw - 24px);
+
+        gap: 8px;
+
+    }
+
+    #portfolio-chat-panel {
+
+        width: calc(100vw - 24px);
+
+        max-height: calc(100vh - 95px);
+        max-height: calc(100dvh - 95px);
+
+        border-radius: 16px;
+
+    }
+
+    #portfolio-chat-panel .pa-header {
+
+        padding: 12px;
+
+        gap: 8px;
+
+    }
+
+    #portfolio-chat-panel .pa-avatar {
+
+        width: 38px;
+        height: 38px;
+
+        flex-shrink: 0;
+
+    }
+
+    #portfolio-chat-panel .pa-header-info h3 {
+
+        font-size: 15px;
+
+    }
+
+    #portfolio-chat-panel .pa-status {
+
+        font-size: 11px;
+
+    }
+
+    #portfolio-chat-panel .pa-icon-button {
+
+        width: 40px;
+        height: 40px;
+
+        flex-shrink: 0;
+
+    }
+
+    #portfolio-chat-panel .pa-messages {
+
+        height: 240px;
+
+        max-height: none;
+
+        padding: 12px;
+
+        gap: 12px;
+
+    }
+
+    #portfolio-chat-panel .pa-bubble {
+
+        font-size: 13px;
+
+        line-height: 1.6;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-area {
+
+        padding: 10px 12px;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-buttons {
+
+        max-height: 85px;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-button {
+
+        font-size: 11px;
+
+        padding: 7px 10px;
+
+        min-height: 36px;
+
+    }
+
+    #portfolio-chat-panel .pa-input-area {
+
+        padding: 10px 12px;
+
+    }
+
+    #portfolio-chat-panel .pa-input {
+
+        font-size: 16px;
+
+        padding: 10px;
+
+    }
+
+    #portfolio-chat-panel .pa-send {
+
+        width: 44px;
+        height: 44px;
+
+    }
+
+    #portfolio-chat-panel .pa-whatsapp {
+
+        font-size: 12px;
+
+        min-height: 40px;
+
+    }
+
+    #portfolio-chat-panel .pa-footer {
+
+        padding: 7px 10px;
+
+        font-size: 10px;
+
+    }
+
+    #portfolioChatWidget .chat-toggle {
+
+        font-size: 13px;
+
+        padding: 12px 16px;
+
+    }
+
+}
+
+/* ===== Small Mobile Devices ===== */
+
+@media (max-width: 360px) {
+
+    #portfolioChatWidget {
+
+        right: 8px !important;
+
+        max-width: calc(100vw - 16px);
+
+    }
+
+    #portfolio-chat-panel {
+
+        width: calc(100vw - 16px);
+
+    }
+
+    #portfolio-chat-panel .pa-header-info h3 {
+
+        font-size: 13px;
+
+    }
+
+    #portfolio-chat-panel .pa-avatar {
+
+        width: 32px;
+        height: 32px;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-buttons {
+
+        max-height: 70px;
+
+    }
+
+    #portfolio-chat-panel .pa-privacy-note {
+
+        font-size: 9px;
+
+    }
+
+}
+
+/* ===== Short Screens and Landscape Mode ===== */
+
+@media (max-height: 650px) {
+
+    #portfolio-chat-panel .pa-messages {
+
+        height: 200px;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-buttons {
+
+        max-height: 65px;
+
+    }
+
+    #portfolio-chat-panel .pa-header {
+
+        padding: 10px 12px;
+
+    }
+
+}
+
+@media (max-height: 450px) {
+
+    #portfolio-chat-panel {
+
+        overflow-y: auto;
+
+    }
+
+    #portfolio-chat-panel .pa-messages {
+
+        flex-shrink: 0;
+
+        min-height: 100px;
+
+    }
+
+    #portfolio-chat-panel .pa-quick-area {
+
+        display: none;
+
+    }
+
+}
+
+/* ===== Prevent Mobile Navigation Overlap ===== */
+
+@media (max-width: 900px) {
+
+    body:has(.nav-links.show-menu) #portfolioChatWidget {
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        pointer-events: none;
+
+    }
+
+}
+
+/* ===== Touch Device Optimization ===== */
+
+@media (pointer: coarse) {
+
+    #portfolio-chat-panel .pa-icon-button,
+    #portfolio-chat-panel .pa-send {
+
+        min-width: 44px;
+
+        min-height: 44px;
+
+    }
+
+}
+
+/* ===== Accessibility ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #portfolioChatWidget,
+    #portfolioChatWidget * {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}

@@ -1,0 +1,219 @@
+<!-- ===== INTELLIGENT PORTFOLIO ASSISTANT ===== -->
+
+<div class="chat-widget" id="portfolioChatWidget">
+
+    <!-- Chat Panel -->
+
+    <div id="portfolio-chat-panel"
+         role="region"
+         aria-label="Portfolio Assistant"
+         hidden>
+
+        <!-- Chat Header -->
+
+        <div class="pa-header">
+
+            <div class="pa-avatar">🤖</div>
+
+            <div class="pa-header-info">
+
+                <h3>Portfolio Assistant</h3>
+
+                <div class="pa-status">
+
+                    <span class="pa-status-dot"></span>
+
+                    <span id="paStatus">
+                        Initializing...
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button type="button"
+                    class="pa-icon-button"
+                    id="paClear"
+                    title="Clear conversation"
+                    aria-label="Clear conversation">
+
+                🗑
+
+            </button>
+
+            <button type="button"
+                    class="pa-icon-button"
+                    id="paClose"
+                    title="Close assistant"
+                    aria-label="Close assistant">
+
+                ✕
+
+            </button>
+
+        </div>
+
+        <!-- Conversation Area -->
+
+        <div class="pa-messages"
+             id="paMessages"
+             role="log"
+             aria-live="polite"
+             aria-label="Chat conversation">
+
+        </div>
+
+        <!-- Quick Questions -->
+
+        <div class="pa-quick-area">
+
+            <p class="pa-quick-title">
+                QUICK QUESTIONS
+            </p>
+
+            <div class="pa-quick-buttons">
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="Tell me about Neeraj">
+
+                    👤 About Me
+
+                </button>
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="What are his technical skills?">
+
+                    💻 Skills
+
+                </button>
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="What projects has he developed?">
+
+                    📂 Projects
+
+                </button>
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="Show me his resume">
+
+                    📄 Resume
+
+                </button>
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="Why should we hire him?">
+
+                    💼 Hire Me
+
+                </button>
+
+                <button type="button"
+                        class="pa-quick-button"
+                        data-question="What is his educational qualification?">
+
+                    🎓 Education
+
+                </button>
+
+                <button type="button"
+        class="pa-quick-button"
+        data-question="Is he suitable for Python Developer?">
+
+    🐍 Python Developer
+
+</button>
+
+<button type="button"
+        class="pa-quick-button"
+        data-question="Is he suitable for Data Analyst?">
+
+    📊 Data Analyst
+
+</button>
+
+<button type="button"
+        class="pa-quick-button"
+        data-question="Can we schedule an interview?">
+
+    📅 Interview
+
+</button>
+
+            </div>
+
+        </div>
+
+        <!-- Message Input -->
+
+        <div class="pa-input-area">
+
+            <form class="pa-form" id="paForm">
+
+                <input type="text"
+                       class="pa-input"
+                       id="paInput"
+                       placeholder="Ask me about the portfolio..."
+                       aria-label="Your question"
+                       maxlength="500"
+                       autocomplete="off"
+                       required>
+
+                <button type="submit"
+                        class="pa-send"
+                        id="paSend"
+                        aria-label="Send message">
+
+                    ➤
+
+                </button>
+
+            </form>
+
+            <!-- WhatsApp Integration -->
+
+            <a href="https://wa.me/918762828712"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="pa-whatsapp">
+
+                💬 Continue on WhatsApp
+
+            </a>
+
+        </div>
+
+        <!-- Assistant Footer -->
+
+        <div class="pa-footer">
+
+            Powered by Portfolio Knowledge Base
+            
+            <span class="pa-privacy-note">
+
+                  Chat history is saved in this browser.
+                  Avoid sharing confidential information.
+
+            </span>
+        </div>
+
+    </div>
+
+    <!-- Floating Message Button -->
+
+    <button type="button"
+            class="chat-toggle"
+            id="paToggle"
+            aria-expanded="false"
+            aria-controls="portfolio-chat-panel">
+
+        💬 Message Me
+
+    </button>
+
+</div>

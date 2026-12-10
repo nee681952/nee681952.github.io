@@ -1,0 +1,351 @@
+
+{
+    "assistant": {
+        "name": "Portfolio Assistant",
+        "version": "1.0.0",
+        "language": "English",
+        "welcome": "Hello! I am Neeraj's virtual portfolio assistant. Ask me about his skills, projects, education, certifications, resume or career interests.",
+        "fallback": "I don't have enough information to answer that question. You can ask me about Neeraj's professional background or contact him directly through WhatsApp."
+    },
+
+    "profile": {
+        "name": "Neeraj J.",
+        "qualification": "Master of Computer Applications",
+        "professional_status": "Fresher",
+        "location": "Karnataka, India",
+        "career_interests": [
+            "Software Developer",
+            "Python Developer",
+            "Data Analyst"
+        ],
+        "summary": "An MCA graduate with knowledge of Python development, database management, web development and data analytics. Interested in building practical software applications and transforming data into meaningful business insights."
+    },
+
+    "education": [
+        {
+            "degree": "Master of Computer Applications",
+            "short_name": "MCA",
+            "institution": "Bapuji Institute of Engineering and Technology, Davanagere",
+            "start_year": 2024,
+            "end_year": 2026,
+            "cgpa": 8.46
+        },
+        {
+            "degree": "Bachelor of Computer Applications",
+            "short_name": "BCA",
+            "institution": "Veerashaiva Degree College, Ballari",
+            "start_year": 2021,
+            "end_year": 2024,
+            "cgpa": 8.31
+        }
+    ],
+
+    "skills": {
+        "programming": [
+            "Python",
+            "JavaScript"
+        ],
+        "web_development": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Flask",
+            "Django Basics"
+        ],
+        "database_management": [
+            "SQL",
+            "MySQL",
+            "Relational Databases",
+            "Joins",
+            "Subqueries",
+            "CTEs",
+            "Window Functions"
+        ],
+        "data_analytics": [
+            "Python for Data Analysis",
+            "Pandas",
+            "NumPy",
+            "Data Cleaning",
+            "Data Visualization",
+            "Exploratory Data Analysis"
+        ],
+        "business_intelligence": [
+            "Power BI",
+            "DAX",
+            "Dashboard Development",
+            "Business Reporting"
+        ],
+        "spreadsheet_analysis": [
+            "Microsoft Excel",
+            "Data Organization",
+            "Reporting"
+        ],
+        "developer_tools": [
+            "Git",
+            "GitHub",
+            "Visual Studio Code",
+            "PyCharm"
+        ],
+        "additional_tools": [
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+        ]
+    },
+
+    "projects": [
+        {
+            "id": "deepfake",
+            "name": "Deepfake Detection System",
+            "category": "Artificial Intelligence and Software Development",
+            "technologies": [
+                "Python",
+                "PyTorch",
+                "EfficientNet-B0",
+                "OpenCV",
+                "MTCNN",
+                "Flask",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "description": "An image-based deepfake detection application that classifies authentic human faces and AI-generated facial images.",
+            "features": [
+                "Face detection and alignment",
+                "Image preprocessing",
+                "Binary image classification",
+                "Flask web application",
+                "Prediction results"
+            ],
+            "keywords": [
+                "deepfake",
+                "fake face",
+                "real face",
+                "artificial intelligence",
+                "machine learning",
+                "image classification"
+            ]
+        },
+        {
+            "id": "cartnexa",
+            "name": "CartNexa - Inventory Management System",
+            "category": "Full Stack Development",
+            "technologies": [
+                "Python",
+                "Flask",
+                "MySQL",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "description": "A full-stack inventory management application designed to manage products, stock, suppliers, customer orders and sales.",
+            "features": [
+                "Product management",
+                "Stock tracking",
+                "Supplier management",
+                "Order management",
+                "Admin and user dashboards",
+                "Invoice generation",
+                "Sales reporting"
+            ],
+            "keywords": [
+                "cartnexa",
+                "inventory",
+                "stock",
+                "flask",
+                "full stack",
+                "ecommerce"
+            ]
+        },
+        {
+            "id": "ecommerce",
+            "name": "E-Commerce Sales and Business Analytics",
+            "category": "Data Analytics",
+            "technologies": [
+                "SQL",
+                "MySQL",
+                "Power BI",
+                "Microsoft Excel"
+            ],
+            "description": "A business analytics project focused on sales performance, customer purchasing behavior, product performance and operational insights.",
+            "features": [
+                "Sales and profit analysis",
+                "Customer segmentation",
+                "RFM analysis",
+                "Product performance analysis",
+                "Interactive five-page dashboard"
+            ],
+            "keywords": [
+                "ecommerce analytics",
+                "sales",
+                "profit",
+                "customer segmentation",
+                "rfm",
+                "business analytics"
+            ]
+        },
+        {
+            "id": "ev-market",
+            "name": "EV Market Analysis",
+            "category": "Data Analytics",
+            "technologies": [
+                "SQL",
+                "Power BI",
+                "Microsoft Excel"
+            ],
+            "description": "A data analytics project focused on understanding electric vehicle market trends.",
+            "features": [
+                "Data analysis",
+                "Market trend analysis",
+                "Data visualization",
+                "Business insights"
+            ],
+            "keywords": [
+                "ev",
+                "electric vehicle",
+                "market analysis",
+                "vehicle analytics"
+            ]
+        },
+        {
+            "id": "rail-pass",
+            "name": "Rail Pass Management System",
+            "category": "Web Development",
+            "technologies": [
+                "PHP",
+                "MySQL"
+            ],
+            "description": "A web-based system for managing student railway pass applications, renewals and administrative verification.",
+            "features": [
+                "Student pass applications",
+                "Pass renewal",
+                "Admin verification",
+                "Record management",
+                "Reports"
+            ],
+            "keywords": [
+                "rail pass",
+                "railway",
+                "student pass",
+                "php",
+                "pass management"
+            ]
+        }
+    ],
+
+    "ongoing_projects": [
+        {
+            "name": "Free Fire Gaming Intelligence and Performance Analytics Platform",
+            "category": "Gaming Analytics",
+            "status": "In Progress",
+            "technologies": [
+                "Python",
+                "MySQL",
+                "Power BI"
+            ],
+            "description": "A gaming analytics platform focused on player performance, weapons, characters and maps."
+        }
+    ],
+
+    "certifications": {
+        "items": [
+            "Python Developer Internship - Unstop Tech Fair",
+            "Introduction to SQL - Simplilearn",
+            "Python Django 101 - Simplilearn SkillUP"
+        ],
+        "page": "certificates.html"
+    },
+
+    "workshops": [
+        {
+            "name": "Accelerated Web Development with Python Using Django",
+            "institution": "Kishkinda University"
+        }
+    ],
+
+    "achievements": [
+        "Secured third place in a workshop",
+        "Volunteered in Kausalya Job Fair 2025"
+    ],
+
+    "professional_strengths": [
+        "Problem Solving",
+        "Analytical Thinking",
+        "Continuous Learning",
+        "Adaptability",
+        "Attention to Detail",
+        "Technical Curiosity"
+    ],
+
+    "career": {
+        "experience_level": "Fresher",
+        "preferred_roles": [
+            "Python Developer",
+            "Software Developer",
+            "Data Analyst",
+            "Associate Software Engineer"
+        ],
+        "interests": [
+            "Backend Development",
+            "Software Development",
+            "Database Management",
+            "Data Analytics",
+            "Business Intelligence"
+        ]
+    },
+
+    "resumes": [
+        {
+            "name": "Software Developer Resume",
+            "category": "Software Development",
+            "url": "assests/Neeraj_Software_Engineer_Ressume.pdf"
+        },
+        {
+            "name": "Data Analyst Resume",
+            "category": "Data Analytics",
+            "url": "assests/Neeraj_Data_Analyst_Resumee.pdf"
+        }
+    ],
+
+    "contact": {
+        "email": "nee681952@gmail.com",
+        "github": "https://github.com/nee681952",
+        "linkedin": "https://www.linkedin.com/in/nee681952",
+        "whatsapp": "https://wa.me/918762828712",
+        "contact_page": "index.html#contact"
+    },
+
+    "navigation": {
+        "home": "index.html#home",
+        "about": "index.html#about",
+        "skills": "index.html#skills",
+        "projects": "index.html#projects",
+        "resume": "index.html#resume",
+        "contact": "index.html#contact",
+        "education": "education.html",
+        "tools": "tools.html",
+        "strengths": "strengths.html",
+        "playground": "playground.html",
+        "terminal": "terminal.html",
+        "certificates": "certificates.html",
+        "workshops": "workshops.html",
+        "highlights": "highlights.html",
+        "faq": "faq.html"
+    },
+
+    "suggested_questions": [
+        "Tell me about Neeraj",
+        "What are his technical skills?",
+        "What projects has he developed?",
+        "What is his educational qualification?",
+        "What programming languages does he know?",
+        "Does he know Python?",
+        "Does he know Power BI?",
+        "Show me his resume",
+        "What job roles is he interested in?",
+        "What are his professional strengths?",
+        "Show me his certifications",
+        "How can I contact him?",
+        "Open Coding Playground",
+        "Open Portfolio Terminal"
+    ]
+}
